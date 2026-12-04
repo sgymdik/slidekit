@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.30/MicrosoftTeams.schema.json",
   "manifestVersion": "1.30",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "id": "af62fd4e-29bf-40c5-ad04-42092f8a4496",
   "developer": {
     "name": "SlideKit",
@@ -639,11 +639,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XCycleAlign-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XCycleAlign-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XCycleAlign-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XCycleAlign-m.png"
                             }
                           ],
                           "supertip": {
@@ -664,11 +664,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XCenterAcross-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XCenterAcross-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XCenterAcross-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XCenterAcross-m.png"
                             }
                           ],
                           "supertip": {
@@ -689,11 +689,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XFontUnify-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFontUnify-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XFontUnify-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFontUnify-m.png"
                             }
                           ],
                           "supertip": {
@@ -714,11 +714,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XIndentUp-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XIndentUp-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XIndentUp-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XIndentUp-m.png"
                             }
                           ],
                           "supertip": {
@@ -739,11 +739,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XIndentDown-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XIndentDown-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XIndentDown-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XIndentDown-m.png"
                             }
                           ],
                           "supertip": {
@@ -835,11 +835,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XCycleDate-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XCycleDate-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XCycleDate-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XCycleDate-m.png"
                             }
                           ],
                           "supertip": {
@@ -860,11 +860,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XDecimalUp-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XDecimalUp-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XDecimalUp-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XDecimalUp-m.png"
                             }
                           ],
                           "supertip": {
@@ -885,11 +885,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XDecimalDown-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XDecimalDown-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XDecimalDown-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XDecimalDown-m.png"
                             }
                           ],
                           "supertip": {
@@ -910,11 +910,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XScaleK-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XScaleK-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XScaleK-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XScaleK-m.png"
                             }
                           ],
                           "supertip": {
@@ -1031,11 +1031,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XTrim-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XTrim-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XTrim-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XTrim-m.png"
                             }
                           ],
                           "supertip": {
@@ -1056,11 +1056,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XTextToNumber-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XTextToNumber-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XTextToNumber-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XTextToNumber-m.png"
                             }
                           ],
                           "supertip": {
@@ -1081,11 +1081,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XFillDown-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFillDown-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XFillDown-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFillDown-m.png"
                             }
                           ],
                           "supertip": {
@@ -1106,11 +1106,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XWrapIfError-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XWrapIfError-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XWrapIfError-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XWrapIfError-m.png"
                             }
                           ],
                           "supertip": {
@@ -1131,11 +1131,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XToggleAbsolute-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XToggleAbsolute-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XToggleAbsolute-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XToggleAbsolute-m.png"
                             }
                           ],
                           "supertip": {
@@ -1156,11 +1156,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XCase-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XCase-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XCase-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XCase-m.png"
                             }
                           ],
                           "supertip": {
@@ -1227,11 +1227,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XTracePrecedents-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XTracePrecedents-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XTracePrecedents-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XTracePrecedents-m.png"
                             }
                           ],
                           "supertip": {
@@ -1252,11 +1252,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XTraceDependents-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XTraceDependents-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XTraceDependents-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XTraceDependents-m.png"
                             }
                           ],
                           "supertip": {
@@ -1277,11 +1277,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XHighlightFormulas-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XHighlightFormulas-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XHighlightFormulas-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XHighlightFormulas-m.png"
                             }
                           ],
                           "supertip": {
@@ -1302,11 +1302,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XFindErrors-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFindErrors-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XFindErrors-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFindErrors-m.png"
                             }
                           ],
                           "supertip": {
@@ -1327,11 +1327,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XInconsistent-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XInconsistent-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XInconsistent-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XInconsistent-m.png"
                             }
                           ],
                           "supertip": {
@@ -1352,11 +1352,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XFindHardcodes-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFindHardcodes-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XFindHardcodes-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFindHardcodes-m.png"
                             }
                           ],
                           "supertip": {
@@ -1423,11 +1423,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetNext-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetNext-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetNext-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetNext-m.png"
                             }
                           ],
                           "supertip": {
@@ -1448,11 +1448,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetPrev-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetPrev-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetPrev-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetPrev-m.png"
                             }
                           ],
                           "supertip": {
@@ -1473,11 +1473,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetIndex-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetIndex-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetIndex-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetIndex-m.png"
                             }
                           ],
                           "supertip": {
@@ -1498,11 +1498,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XResetView-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XResetView-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XResetView-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XResetView-m.png"
                             }
                           ],
                           "supertip": {
@@ -1523,11 +1523,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XGridlines-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XGridlines-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XGridlines-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XGridlines-m.png"
                             }
                           ],
                           "supertip": {
@@ -1548,11 +1548,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XFreeze-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFreeze-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XFreeze-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFreeze-m.png"
                             }
                           ],
                           "supertip": {
@@ -1573,11 +1573,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XGroupRows-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XGroupRows-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XGroupRows-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XGroupRows-m.png"
                             }
                           ],
                           "supertip": {
@@ -1598,11 +1598,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XUngroupRows-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XUngroupRows-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XUngroupRows-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XUngroupRows-m.png"
                             }
                           ],
                           "supertip": {
@@ -1719,11 +1719,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XAIExplain-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XAIExplain-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XAIExplain-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XAIExplain-m.png"
                             }
                           ],
                           "supertip": {
@@ -1744,11 +1744,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XAISummary-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XAISummary-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XAISummary-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XAISummary-m.png"
                             }
                           ],
                           "supertip": {
@@ -1769,11 +1769,11 @@
                             },
                             {
                               "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XPane-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XPane-m.png"
                             },
                             {
                               "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/XPane-32.png"
+                              "url": "https://sgymdik.github.io/slidekit/assets/XPane-m.png"
                             }
                           ],
                           "supertip": {

@@ -130,6 +130,7 @@ class Pen:
 
 
 ICONS = {}
+MENU_ART = 20  # visible size of menu-item icons (px, inside a 32px image)
 
 
 def icon(fn):
@@ -809,6 +810,13 @@ def main(argv):
     for n in names:
         for px in (16, 32, 80):
             render(n, px).save(os.path.join(ASSETS, f"{n}-{px}.png"))
+        # menu-item art: Mac draws menu icons at the 80 slot's pixel size, so
+        # shrink the 32px art to MENU_ART px inside a transparent 32px canvas
+        m = Image.new("RGBA", (32, 32), (0, 0, 0, 0))
+        art = render(n, 80).resize((MENU_ART, MENU_ART), Image.LANCZOS)
+        o = (32 - MENU_ART) // 2
+        m.alpha_composite(art, (o, o))
+        m.save(os.path.join(ASSETS, f"{n}-m.png"))
     if "--sheet" in argv:
         out = argv[argv.index("--sheet") + 1]
         cols, cw, ch = 10, 150, 96

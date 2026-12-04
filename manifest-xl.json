@@ -581,56 +581,6 @@
                       "keytip": "4"
                     },
                     {
-                      "id": "B_XCycleAlign",
-                      "type": "button",
-                      "label": "F4 横位置を巡回",
-                      "icons": [
-                        {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XCycleAlign-16.png"
-                        },
-                        {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XCycleAlign-32.png"
-                        },
-                        {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XCycleAlign-80.png"
-                        }
-                      ],
-                      "supertip": {
-                        "title": "横位置を巡回",
-                        "description": "左 → 中央 → 右 → 選択範囲内で中央（結合しない中央）を巡回　⌥ → Y → F4　⌃⌥A　⌃⌥P → AL"
-                      },
-                      "actionId": "R_XCycleAlign",
-                      "keytip": "F4"
-                    },
-                    {
-                      "id": "B_XCenterAcross",
-                      "type": "button",
-                      "label": "F5 選択範囲内で中央",
-                      "icons": [
-                        {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XCenterAcross-16.png"
-                        },
-                        {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XCenterAcross-32.png"
-                        },
-                        {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XCenterAcross-80.png"
-                        }
-                      ],
-                      "supertip": {
-                        "title": "選択範囲内で中央",
-                        "description": "結合せずに中央揃え（セル結合の代替）　⌥ → Y → F5　⌃⌥M　⌃⌥P → CA"
-                      },
-                      "actionId": "R_XCenterAcross",
-                      "keytip": "F5"
-                    },
-                    {
                       "id": "B_XHeaderStyle",
                       "type": "button",
                       "label": "5 見出しスタイル",
@@ -656,79 +606,155 @@
                       "keytip": "5"
                     },
                     {
-                      "id": "B_XFontUnify",
-                      "type": "button",
-                      "label": "F7 フォントを揃える",
+                      "id": "M_xFormat",
+                      "type": "menu",
+                      "label": "F 書式 ▾",
                       "icons": [
                         {
                           "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XFontUnify-16.png"
+                          "url": "https://sgymdik.github.io/slidekit/assets/XCycleAlign-16.png"
                         },
                         {
                           "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XFontUnify-32.png"
+                          "url": "https://sgymdik.github.io/slidekit/assets/XCycleAlign-32.png"
                         },
                         {
                           "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XFontUnify-80.png"
+                          "url": "https://sgymdik.github.io/slidekit/assets/XCycleAlign-80.png"
                         }
                       ],
                       "supertip": {
-                        "title": "フォントを揃える",
-                        "description": "全シートの文字を Meiryo などに揃える。標準スタイルも変えて、これから入力するセルも同じフォントに　⌥ → Y → F7　⌃⌥⇧T　⌃⌥P → FU"
+                        "title": "書式",
+                        "description": "横位置を巡回・選択範囲内で中央・フォントを揃える・インデント +・インデント −　⌥ → Y → F → 番号"
                       },
-                      "actionId": "R_XFontUnify",
-                      "keytip": "F7"
-                    },
-                    {
-                      "id": "B_XIndentUp",
-                      "type": "button",
-                      "label": "F8 インデント +",
-                      "icons": [
+                      "keytip": "F",
+                      "items": [
                         {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XIndentUp-16.png"
+                          "id": "B_XCycleAlign",
+                          "label": "横位置を巡回",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XCycleAlign-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XCycleAlign-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XCycleAlign-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "横位置を巡回",
+                            "description": "左 → 中央 → 右 → 選択範囲内で中央（結合しない中央）を巡回　⌥ → Y → F4　⌃⌥A　⌃⌥P → AL"
+                          },
+                          "actionId": "R_XCycleAlign",
+                          "keytip": "4",
+                          "type": "menuItem"
                         },
                         {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XIndentUp-32.png"
+                          "id": "B_XCenterAcross",
+                          "label": "選択範囲内で中央",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XCenterAcross-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XCenterAcross-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XCenterAcross-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "選択範囲内で中央",
+                            "description": "結合せずに中央揃え（セル結合の代替）　⌥ → Y → F5　⌃⌥M　⌃⌥P → CA"
+                          },
+                          "actionId": "R_XCenterAcross",
+                          "keytip": "5",
+                          "type": "menuItem"
                         },
                         {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XIndentUp-80.png"
+                          "id": "B_XFontUnify",
+                          "label": "フォントを揃える",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFontUnify-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFontUnify-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFontUnify-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "フォントを揃える",
+                            "description": "全シートの文字を Meiryo などに揃える。標準スタイルも変えて、これから入力するセルも同じフォントに　⌥ → Y → F7　⌃⌥⇧T　⌃⌥P → FU"
+                          },
+                          "actionId": "R_XFontUnify",
+                          "keytip": "7",
+                          "type": "menuItem"
+                        },
+                        {
+                          "id": "B_XIndentUp",
+                          "label": "インデント +",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XIndentUp-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XIndentUp-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XIndentUp-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "インデント +",
+                            "description": "インデントを 1 段増やす　⌥ → Y → F8　⌃⌥→　⌃⌥P → I+"
+                          },
+                          "actionId": "R_XIndentUp",
+                          "keytip": "8",
+                          "type": "menuItem"
+                        },
+                        {
+                          "id": "B_XIndentDown",
+                          "label": "インデント −",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XIndentDown-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XIndentDown-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XIndentDown-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "インデント −",
+                            "description": "インデントを 1 段減らす　⌥ → Y → F9　⌃⌥←　⌃⌥P → I-"
+                          },
+                          "actionId": "R_XIndentDown",
+                          "keytip": "9",
+                          "type": "menuItem"
                         }
-                      ],
-                      "supertip": {
-                        "title": "インデント +",
-                        "description": "インデントを 1 段増やす　⌥ → Y → F8　⌃⌥→　⌃⌥P → I+"
-                      },
-                      "actionId": "R_XIndentUp",
-                      "keytip": "F8"
-                    },
-                    {
-                      "id": "B_XIndentDown",
-                      "type": "button",
-                      "label": "F9 インデント −",
-                      "icons": [
-                        {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XIndentDown-16.png"
-                        },
-                        {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XIndentDown-32.png"
-                        },
-                        {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XIndentDown-80.png"
-                        }
-                      ],
-                      "supertip": {
-                        "title": "インデント −",
-                        "description": "インデントを 1 段減らす　⌥ → Y → F9　⌃⌥←　⌃⌥P → I-"
-                      },
-                      "actionId": "R_XIndentDown",
-                      "keytip": "F9"
+                      ]
                     }
                   ]
                 },
@@ -776,9 +802,9 @@
                       "keytip": "1"
                     },
                     {
-                      "id": "B_XCycleDate",
-                      "type": "button",
-                      "label": "N2 日付書式を巡回",
+                      "id": "M_xNumber",
+                      "type": "menu",
+                      "label": "N 数値 ▾",
                       "icons": [
                         {
                           "size": 16,
@@ -794,86 +820,112 @@
                         }
                       ],
                       "supertip": {
-                        "title": "日付書式を巡回",
-                        "description": "yyyy/mm/dd → yyyy-mm-dd → m/d → yyyy年m月d日 → mmm-yy を巡回　⌥ → Y → N2　⌃⌥2　⌃⌥P → N2"
+                        "title": "数値",
+                        "description": "日付書式を巡回・小数桁 +・小数桁 −・千単位表示　⌥ → Y → N → 番号"
                       },
-                      "actionId": "R_XCycleDate",
-                      "keytip": "N2"
-                    },
-                    {
-                      "id": "B_XDecimalUp",
-                      "type": "button",
-                      "label": "N3 小数桁 +",
-                      "icons": [
+                      "keytip": "N",
+                      "items": [
                         {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XDecimalUp-16.png"
+                          "id": "B_XCycleDate",
+                          "label": "日付書式を巡回",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XCycleDate-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XCycleDate-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XCycleDate-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "日付書式を巡回",
+                            "description": "yyyy/mm/dd → yyyy-mm-dd → m/d → yyyy年m月d日 → mmm-yy を巡回　⌥ → Y → N2　⌃⌥2　⌃⌥P → N2"
+                          },
+                          "actionId": "R_XCycleDate",
+                          "keytip": "2",
+                          "type": "menuItem"
                         },
                         {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XDecimalUp-32.png"
+                          "id": "B_XDecimalUp",
+                          "label": "小数桁 +",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XDecimalUp-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XDecimalUp-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XDecimalUp-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "小数桁 +",
+                            "description": "小数点以下の桁を 1 つ増やす　⌥ → Y → N3　⌃⌥⇧↑　⌃⌥P → D+"
+                          },
+                          "actionId": "R_XDecimalUp",
+                          "keytip": "3",
+                          "type": "menuItem"
                         },
                         {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XDecimalUp-80.png"
+                          "id": "B_XDecimalDown",
+                          "label": "小数桁 −",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XDecimalDown-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XDecimalDown-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XDecimalDown-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "小数桁 −",
+                            "description": "小数点以下の桁を 1 つ減らす　⌥ → Y → N4　⌃⌥⇧↓　⌃⌥P → D-"
+                          },
+                          "actionId": "R_XDecimalDown",
+                          "keytip": "4",
+                          "type": "menuItem"
+                        },
+                        {
+                          "id": "B_XScaleK",
+                          "label": "千単位表示",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XScaleK-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XScaleK-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XScaleK-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "千単位表示",
+                            "description": "値はそのまま、表示だけ千単位（#,##0,）にする　⌥ → Y → N5　⌃⌥P → NK"
+                          },
+                          "actionId": "R_XScaleK",
+                          "keytip": "5",
+                          "type": "menuItem"
                         }
-                      ],
-                      "supertip": {
-                        "title": "小数桁 +",
-                        "description": "小数点以下の桁を 1 つ増やす　⌥ → Y → N3　⌃⌥⇧↑　⌃⌥P → D+"
-                      },
-                      "actionId": "R_XDecimalUp",
-                      "keytip": "N3"
-                    },
-                    {
-                      "id": "B_XDecimalDown",
-                      "type": "button",
-                      "label": "N4 小数桁 −",
-                      "icons": [
-                        {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XDecimalDown-16.png"
-                        },
-                        {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XDecimalDown-32.png"
-                        },
-                        {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XDecimalDown-80.png"
-                        }
-                      ],
-                      "supertip": {
-                        "title": "小数桁 −",
-                        "description": "小数点以下の桁を 1 つ減らす　⌥ → Y → N4　⌃⌥⇧↓　⌃⌥P → D-"
-                      },
-                      "actionId": "R_XDecimalDown",
-                      "keytip": "N4"
-                    },
-                    {
-                      "id": "B_XScaleK",
-                      "type": "button",
-                      "label": "N5 千単位表示",
-                      "icons": [
-                        {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XScaleK-16.png"
-                        },
-                        {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XScaleK-32.png"
-                        },
-                        {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XScaleK-80.png"
-                        }
-                      ],
-                      "supertip": {
-                        "title": "千単位表示",
-                        "description": "値はそのまま、表示だけ千単位（#,##0,）にする　⌥ → Y → N5　⌃⌥P → NK"
-                      },
-                      "actionId": "R_XScaleK",
-                      "keytip": "N5"
+                      ]
                     }
                   ]
                 },
@@ -921,31 +973,6 @@
                       "keytip": "6"
                     },
                     {
-                      "id": "B_XTrim",
-                      "type": "button",
-                      "label": "C2 空白を除去",
-                      "icons": [
-                        {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XTrim-16.png"
-                        },
-                        {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XTrim-32.png"
-                        },
-                        {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XTrim-80.png"
-                        }
-                      ],
-                      "supertip": {
-                        "title": "空白を除去",
-                        "description": "前後の空白・全角空白・連続空白を除去　⌥ → Y → C2　⌃⌥P → TM"
-                      },
-                      "actionId": "R_XTrim",
-                      "keytip": "C2"
-                    },
-                    {
                       "id": "B_XToValues",
                       "type": "button",
                       "label": "7 値に変換",
@@ -971,129 +998,180 @@
                       "keytip": "7"
                     },
                     {
-                      "id": "B_XTextToNumber",
-                      "type": "button",
-                      "label": "C4 文字列→数値",
+                      "id": "M_xCells",
+                      "type": "menu",
+                      "label": "C セル ▾",
                       "icons": [
                         {
                           "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XTextToNumber-16.png"
+                          "url": "https://sgymdik.github.io/slidekit/assets/XTrim-16.png"
                         },
                         {
                           "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XTextToNumber-32.png"
+                          "url": "https://sgymdik.github.io/slidekit/assets/XTrim-32.png"
                         },
                         {
                           "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XTextToNumber-80.png"
+                          "url": "https://sgymdik.github.io/slidekit/assets/XTrim-80.png"
                         }
                       ],
                       "supertip": {
-                        "title": "文字列→数値",
-                        "description": "文字列として入っている数字（全角・カンマ付き含む）を数値に変換　⌥ → Y → C4　⌃⌥P → TN"
+                        "title": "セル",
+                        "description": "空白を除去・文字列→数値・空白を上の値で埋める・IFERROR で囲む・参照の絶対/相対・大文字/小文字/全半角　⌥ → Y → C → 番号"
                       },
-                      "actionId": "R_XTextToNumber",
-                      "keytip": "C4"
-                    },
-                    {
-                      "id": "B_XFillDown",
-                      "type": "button",
-                      "label": "C5 空白を上の値で埋める",
-                      "icons": [
+                      "keytip": "C",
+                      "items": [
                         {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XFillDown-16.png"
+                          "id": "B_XTrim",
+                          "label": "空白を除去",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XTrim-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XTrim-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XTrim-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "空白を除去",
+                            "description": "前後の空白・全角空白・連続空白を除去　⌥ → Y → C2　⌃⌥P → TM"
+                          },
+                          "actionId": "R_XTrim",
+                          "keytip": "2",
+                          "type": "menuItem"
                         },
                         {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XFillDown-32.png"
+                          "id": "B_XTextToNumber",
+                          "label": "文字列→数値",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XTextToNumber-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XTextToNumber-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XTextToNumber-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "文字列→数値",
+                            "description": "文字列として入っている数字（全角・カンマ付き含む）を数値に変換　⌥ → Y → C4　⌃⌥P → TN"
+                          },
+                          "actionId": "R_XTextToNumber",
+                          "keytip": "4",
+                          "type": "menuItem"
                         },
                         {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XFillDown-80.png"
+                          "id": "B_XFillDown",
+                          "label": "空白を上の値で埋める",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFillDown-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFillDown-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFillDown-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "空白を上の値で埋める",
+                            "description": "選択範囲内の空白セルを、すぐ上の値で埋める（帳票の縦結合崩し）　⌥ → Y → C5　⌃⌥D　⌃⌥P → FD"
+                          },
+                          "actionId": "R_XFillDown",
+                          "keytip": "5",
+                          "type": "menuItem"
+                        },
+                        {
+                          "id": "B_XWrapIfError",
+                          "label": "IFERROR で囲む",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XWrapIfError-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XWrapIfError-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XWrapIfError-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "IFERROR で囲む",
+                            "description": "数式を IFERROR(…, \"\") で囲む　⌥ → Y → C6　⌃⌥P → IE"
+                          },
+                          "actionId": "R_XWrapIfError",
+                          "keytip": "6",
+                          "type": "menuItem"
+                        },
+                        {
+                          "id": "B_XToggleAbsolute",
+                          "label": "参照の絶対/相対",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XToggleAbsolute-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XToggleAbsolute-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XToggleAbsolute-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "参照の絶対/相対",
+                            "description": "選択範囲の数式の参照を A1 → $A$1 → A$1 → $A1 → A1 と巡回　⌥ → Y → C7　⌃⌥4　⌃⌥P → AB"
+                          },
+                          "actionId": "R_XToggleAbsolute",
+                          "keytip": "7",
+                          "type": "menuItem"
+                        },
+                        {
+                          "id": "B_XCase",
+                          "label": "大文字/小文字/全半角",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XCase-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XCase-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XCase-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "大文字/小文字/全半角",
+                            "description": "UPPER → lower → 全角→半角 を巡回　⌥ → Y → C8　⌃⌥P → CS"
+                          },
+                          "actionId": "R_XCase",
+                          "keytip": "8",
+                          "type": "menuItem"
                         }
-                      ],
-                      "supertip": {
-                        "title": "空白を上の値で埋める",
-                        "description": "選択範囲内の空白セルを、すぐ上の値で埋める（帳票の縦結合崩し）　⌥ → Y → C5　⌃⌥D　⌃⌥P → FD"
-                      },
-                      "actionId": "R_XFillDown",
-                      "keytip": "C5"
-                    },
-                    {
-                      "id": "B_XWrapIfError",
-                      "type": "button",
-                      "label": "C6 IFERROR で囲む",
-                      "icons": [
-                        {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XWrapIfError-16.png"
-                        },
-                        {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XWrapIfError-32.png"
-                        },
-                        {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XWrapIfError-80.png"
-                        }
-                      ],
-                      "supertip": {
-                        "title": "IFERROR で囲む",
-                        "description": "数式を IFERROR(…, \"\") で囲む　⌥ → Y → C6　⌃⌥P → IE"
-                      },
-                      "actionId": "R_XWrapIfError",
-                      "keytip": "C6"
-                    },
-                    {
-                      "id": "B_XToggleAbsolute",
-                      "type": "button",
-                      "label": "C7 参照の絶対/相対",
-                      "icons": [
-                        {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XToggleAbsolute-16.png"
-                        },
-                        {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XToggleAbsolute-32.png"
-                        },
-                        {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XToggleAbsolute-80.png"
-                        }
-                      ],
-                      "supertip": {
-                        "title": "参照の絶対/相対",
-                        "description": "選択範囲の数式の参照を A1 → $A$1 → A$1 → $A1 → A1 と巡回　⌥ → Y → C7　⌃⌥4　⌃⌥P → AB"
-                      },
-                      "actionId": "R_XToggleAbsolute",
-                      "keytip": "C7"
-                    },
-                    {
-                      "id": "B_XCase",
-                      "type": "button",
-                      "label": "C8 大文字/小文字/全半角",
-                      "icons": [
-                        {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XCase-16.png"
-                        },
-                        {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XCase-32.png"
-                        },
-                        {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XCase-80.png"
-                        }
-                      ],
-                      "supertip": {
-                        "title": "大文字/小文字/全半角",
-                        "description": "UPPER → lower → 全角→半角 を巡回　⌥ → Y → C8　⌃⌥P → CS"
-                      },
-                      "actionId": "R_XCase",
-                      "keytip": "C8"
+                      ]
                     }
                   ]
                 },
@@ -1116,9 +1194,9 @@
                   ],
                   "controls": [
                     {
-                      "id": "B_XTracePrecedents",
-                      "type": "button",
-                      "label": "A1 参照元へジャンプ",
+                      "id": "M_xAudit",
+                      "type": "menu",
+                      "label": "A 検査 ▾",
                       "icons": [
                         {
                           "size": 16,
@@ -1134,136 +1212,162 @@
                         }
                       ],
                       "supertip": {
-                        "title": "参照元へジャンプ",
-                        "description": "アクティブセルの参照元を選択（もう一度で次へ）　⌥ → Y → A1　⌃⌥R　⌃⌥P → TP"
+                        "title": "検査",
+                        "description": "参照元へジャンプ・参照先へジャンプ・数式/定数を色分け・エラーセルを選択・数式のずれを検出・数式内の直書き数値　⌥ → Y → A → 番号"
                       },
-                      "actionId": "R_XTracePrecedents",
-                      "keytip": "A1"
-                    },
-                    {
-                      "id": "B_XTraceDependents",
-                      "type": "button",
-                      "label": "A2 参照先へジャンプ",
-                      "icons": [
+                      "keytip": "A",
+                      "items": [
                         {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XTraceDependents-16.png"
+                          "id": "B_XTracePrecedents",
+                          "label": "参照元へジャンプ",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XTracePrecedents-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XTracePrecedents-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XTracePrecedents-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "参照元へジャンプ",
+                            "description": "アクティブセルの参照元を選択（もう一度で次へ）　⌥ → Y → A1　⌃⌥R　⌃⌥P → TP"
+                          },
+                          "actionId": "R_XTracePrecedents",
+                          "keytip": "1",
+                          "type": "menuItem"
                         },
                         {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XTraceDependents-32.png"
+                          "id": "B_XTraceDependents",
+                          "label": "参照先へジャンプ",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XTraceDependents-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XTraceDependents-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XTraceDependents-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "参照先へジャンプ",
+                            "description": "アクティブセルを参照しているセルを選択　⌥ → Y → A2　⌃⌥⇧R　⌃⌥P → TD"
+                          },
+                          "actionId": "R_XTraceDependents",
+                          "keytip": "2",
+                          "type": "menuItem"
                         },
                         {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XTraceDependents-80.png"
+                          "id": "B_XHighlightFormulas",
+                          "label": "数式/定数を色分け",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XHighlightFormulas-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XHighlightFormulas-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XHighlightFormulas-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "数式/定数を色分け",
+                            "description": "数式・定数・他シート参照を色分けハイライト（もう一度で解除）　⌥ → Y → A3　⌃⌥P → HF"
+                          },
+                          "actionId": "R_XHighlightFormulas",
+                          "keytip": "3",
+                          "type": "menuItem"
+                        },
+                        {
+                          "id": "B_XFindErrors",
+                          "label": "エラーセルを選択",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFindErrors-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFindErrors-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFindErrors-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "エラーセルを選択",
+                            "description": "シート内の #N/A #DIV/0! などエラーのセルを全選択　⌥ → Y → A4　⌃⌥E　⌃⌥P → ER"
+                          },
+                          "actionId": "R_XFindErrors",
+                          "keytip": "4",
+                          "type": "menuItem"
+                        },
+                        {
+                          "id": "B_XInconsistent",
+                          "label": "数式のずれを検出",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XInconsistent-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XInconsistent-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XInconsistent-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "数式のずれを検出",
+                            "description": "同じ行・列に並ぶ数式の中で、1 つだけ形の違うもの（コピーし忘れ・直書き）を選択　⌥ → Y → A5　⌃⌥⇧I　⌃⌥P → IC"
+                          },
+                          "actionId": "R_XInconsistent",
+                          "keytip": "5",
+                          "type": "menuItem"
+                        },
+                        {
+                          "id": "B_XFindHardcodes",
+                          "label": "数式内の直書き数値",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFindHardcodes-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFindHardcodes-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFindHardcodes-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "数式内の直書き数値",
+                            "description": "数式中に定数（=A1*1.1 の 1.1 など）を含むセルを選択　⌥ → Y → A6　⌃⌥P → HC"
+                          },
+                          "actionId": "R_XFindHardcodes",
+                          "keytip": "6",
+                          "type": "menuItem"
                         }
-                      ],
-                      "supertip": {
-                        "title": "参照先へジャンプ",
-                        "description": "アクティブセルを参照しているセルを選択　⌥ → Y → A2　⌃⌥⇧R　⌃⌥P → TD"
-                      },
-                      "actionId": "R_XTraceDependents",
-                      "keytip": "A2"
-                    },
-                    {
-                      "id": "B_XHighlightFormulas",
-                      "type": "button",
-                      "label": "A3 数式/定数を色分け",
-                      "icons": [
-                        {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XHighlightFormulas-16.png"
-                        },
-                        {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XHighlightFormulas-32.png"
-                        },
-                        {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XHighlightFormulas-80.png"
-                        }
-                      ],
-                      "supertip": {
-                        "title": "数式/定数を色分け",
-                        "description": "数式・定数・他シート参照を色分けハイライト（もう一度で解除）　⌥ → Y → A3　⌃⌥P → HF"
-                      },
-                      "actionId": "R_XHighlightFormulas",
-                      "keytip": "A3"
-                    },
-                    {
-                      "id": "B_XFindErrors",
-                      "type": "button",
-                      "label": "A4 エラーセルを選択",
-                      "icons": [
-                        {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XFindErrors-16.png"
-                        },
-                        {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XFindErrors-32.png"
-                        },
-                        {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XFindErrors-80.png"
-                        }
-                      ],
-                      "supertip": {
-                        "title": "エラーセルを選択",
-                        "description": "シート内の #N/A #DIV/0! などエラーのセルを全選択　⌥ → Y → A4　⌃⌥E　⌃⌥P → ER"
-                      },
-                      "actionId": "R_XFindErrors",
-                      "keytip": "A4"
-                    },
-                    {
-                      "id": "B_XInconsistent",
-                      "type": "button",
-                      "label": "A5 数式のずれを検出",
-                      "icons": [
-                        {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XInconsistent-16.png"
-                        },
-                        {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XInconsistent-32.png"
-                        },
-                        {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XInconsistent-80.png"
-                        }
-                      ],
-                      "supertip": {
-                        "title": "数式のずれを検出",
-                        "description": "同じ行・列に並ぶ数式の中で、1 つだけ形の違うもの（コピーし忘れ・直書き）を選択　⌥ → Y → A5　⌃⌥⇧I　⌃⌥P → IC"
-                      },
-                      "actionId": "R_XInconsistent",
-                      "keytip": "A5"
-                    },
-                    {
-                      "id": "B_XFindHardcodes",
-                      "type": "button",
-                      "label": "A6 数式内の直書き数値",
-                      "icons": [
-                        {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XFindHardcodes-16.png"
-                        },
-                        {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XFindHardcodes-32.png"
-                        },
-                        {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XFindHardcodes-80.png"
-                        }
-                      ],
-                      "supertip": {
-                        "title": "数式内の直書き数値",
-                        "description": "数式中に定数（=A1*1.1 の 1.1 など）を含むセルを選択　⌥ → Y → A6　⌃⌥P → HC"
-                      },
-                      "actionId": "R_XFindHardcodes",
-                      "keytip": "A6"
+                      ]
                     }
                   ]
                 },
@@ -1286,9 +1390,9 @@
                   ],
                   "controls": [
                     {
-                      "id": "B_XSheetNext",
-                      "type": "button",
-                      "label": "S1 次のシート",
+                      "id": "M_xSheet",
+                      "type": "menu",
+                      "label": "S シート ▾",
                       "icons": [
                         {
                           "size": 16,
@@ -1304,186 +1408,212 @@
                         }
                       ],
                       "supertip": {
-                        "title": "次のシート",
-                        "description": "次のシートへ移動　⌥ → Y → S1　⌃⌥⇧→　⌃⌥P → >>"
+                        "title": "シート",
+                        "description": "次のシート・前のシート・目次シート作成・全シート A1 へ・枠線表示 切替・ウィンドウ枠固定・行/列をグループ化・グループ解除　⌥ → Y → S → 番号"
                       },
-                      "actionId": "R_XSheetNext",
-                      "keytip": "S1"
-                    },
-                    {
-                      "id": "B_XSheetPrev",
-                      "type": "button",
-                      "label": "S2 前のシート",
-                      "icons": [
+                      "keytip": "S",
+                      "items": [
                         {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XSheetPrev-16.png"
+                          "id": "B_XSheetNext",
+                          "label": "次のシート",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetNext-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetNext-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetNext-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "次のシート",
+                            "description": "次のシートへ移動　⌥ → Y → S1　⌃⌥⇧→　⌃⌥P → >>"
+                          },
+                          "actionId": "R_XSheetNext",
+                          "keytip": "1",
+                          "type": "menuItem"
                         },
                         {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XSheetPrev-32.png"
+                          "id": "B_XSheetPrev",
+                          "label": "前のシート",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetPrev-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetPrev-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetPrev-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "前のシート",
+                            "description": "前のシートへ移動　⌥ → Y → S2　⌃⌥⇧←　⌃⌥P → <<"
+                          },
+                          "actionId": "R_XSheetPrev",
+                          "keytip": "2",
+                          "type": "menuItem"
                         },
                         {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XSheetPrev-80.png"
+                          "id": "B_XSheetIndex",
+                          "label": "目次シート作成",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetIndex-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetIndex-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XSheetIndex-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "目次シート作成",
+                            "description": "全シートへのハイパーリンク付き目次シートを先頭に作成　⌥ → Y → S3　⌃⌥P → TC"
+                          },
+                          "actionId": "R_XSheetIndex",
+                          "keytip": "3",
+                          "type": "menuItem"
+                        },
+                        {
+                          "id": "B_XResetView",
+                          "label": "全シート A1 へ",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XResetView-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XResetView-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XResetView-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "全シート A1 へ",
+                            "description": "全シートの選択を A1 に戻し、先頭シートを表示（提出前の作法）　⌥ → Y → S4　⌃⌥0　⌃⌥P → A1"
+                          },
+                          "actionId": "R_XResetView",
+                          "keytip": "4",
+                          "type": "menuItem"
+                        },
+                        {
+                          "id": "B_XGridlines",
+                          "label": "枠線表示 切替",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XGridlines-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XGridlines-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XGridlines-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "枠線表示 切替",
+                            "description": "シートの枠線の表示/非表示を切替　⌥ → Y → S5　⌃⌥L　⌃⌥P → GL"
+                          },
+                          "actionId": "R_XGridlines",
+                          "keytip": "5",
+                          "type": "menuItem"
+                        },
+                        {
+                          "id": "B_XFreeze",
+                          "label": "ウィンドウ枠固定",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFreeze-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFreeze-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XFreeze-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "ウィンドウ枠固定",
+                            "description": "アクティブセルの左上で固定（固定済みなら解除）　⌥ → Y → S6　⌃⌥Z　⌃⌥P → FZ"
+                          },
+                          "actionId": "R_XFreeze",
+                          "keytip": "6",
+                          "type": "menuItem"
+                        },
+                        {
+                          "id": "B_XGroupRows",
+                          "label": "行/列をグループ化",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XGroupRows-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XGroupRows-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XGroupRows-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "行/列をグループ化",
+                            "description": "選択した行（列全体を選んでいれば列）をグループ化　⌥ → Y → S7　⌃⌥G　⌃⌥P → GR"
+                          },
+                          "actionId": "R_XGroupRows",
+                          "keytip": "7",
+                          "type": "menuItem"
+                        },
+                        {
+                          "id": "B_XUngroupRows",
+                          "label": "グループ解除",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XUngroupRows-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XUngroupRows-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XUngroupRows-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "グループ解除",
+                            "description": "選択した行/列のグループを解除　⌥ → Y → S8　⌃⌥U　⌃⌥P → UG"
+                          },
+                          "actionId": "R_XUngroupRows",
+                          "keytip": "8",
+                          "type": "menuItem"
                         }
-                      ],
-                      "supertip": {
-                        "title": "前のシート",
-                        "description": "前のシートへ移動　⌥ → Y → S2　⌃⌥⇧←　⌃⌥P → <<"
-                      },
-                      "actionId": "R_XSheetPrev",
-                      "keytip": "S2"
-                    },
-                    {
-                      "id": "B_XSheetIndex",
-                      "type": "button",
-                      "label": "S3 目次シート作成",
-                      "icons": [
-                        {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XSheetIndex-16.png"
-                        },
-                        {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XSheetIndex-32.png"
-                        },
-                        {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XSheetIndex-80.png"
-                        }
-                      ],
-                      "supertip": {
-                        "title": "目次シート作成",
-                        "description": "全シートへのハイパーリンク付き目次シートを先頭に作成　⌥ → Y → S3　⌃⌥P → TC"
-                      },
-                      "actionId": "R_XSheetIndex",
-                      "keytip": "S3"
-                    },
-                    {
-                      "id": "B_XResetView",
-                      "type": "button",
-                      "label": "S4 全シート A1 へ",
-                      "icons": [
-                        {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XResetView-16.png"
-                        },
-                        {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XResetView-32.png"
-                        },
-                        {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XResetView-80.png"
-                        }
-                      ],
-                      "supertip": {
-                        "title": "全シート A1 へ",
-                        "description": "全シートの選択を A1 に戻し、先頭シートを表示（提出前の作法）　⌥ → Y → S4　⌃⌥0　⌃⌥P → A1"
-                      },
-                      "actionId": "R_XResetView",
-                      "keytip": "S4"
-                    },
-                    {
-                      "id": "B_XGridlines",
-                      "type": "button",
-                      "label": "S5 枠線表示 切替",
-                      "icons": [
-                        {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XGridlines-16.png"
-                        },
-                        {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XGridlines-32.png"
-                        },
-                        {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XGridlines-80.png"
-                        }
-                      ],
-                      "supertip": {
-                        "title": "枠線表示 切替",
-                        "description": "シートの枠線の表示/非表示を切替　⌥ → Y → S5　⌃⌥L　⌃⌥P → GL"
-                      },
-                      "actionId": "R_XGridlines",
-                      "keytip": "S5"
-                    },
-                    {
-                      "id": "B_XFreeze",
-                      "type": "button",
-                      "label": "S6 ウィンドウ枠固定",
-                      "icons": [
-                        {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XFreeze-16.png"
-                        },
-                        {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XFreeze-32.png"
-                        },
-                        {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XFreeze-80.png"
-                        }
-                      ],
-                      "supertip": {
-                        "title": "ウィンドウ枠固定",
-                        "description": "アクティブセルの左上で固定（固定済みなら解除）　⌥ → Y → S6　⌃⌥Z　⌃⌥P → FZ"
-                      },
-                      "actionId": "R_XFreeze",
-                      "keytip": "S6"
-                    },
-                    {
-                      "id": "B_XGroupRows",
-                      "type": "button",
-                      "label": "S7 行/列をグループ化",
-                      "icons": [
-                        {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XGroupRows-16.png"
-                        },
-                        {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XGroupRows-32.png"
-                        },
-                        {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XGroupRows-80.png"
-                        }
-                      ],
-                      "supertip": {
-                        "title": "行/列をグループ化",
-                        "description": "選択した行（列全体を選んでいれば列）をグループ化　⌥ → Y → S7　⌃⌥G　⌃⌥P → GR"
-                      },
-                      "actionId": "R_XGroupRows",
-                      "keytip": "S7"
-                    },
-                    {
-                      "id": "B_XUngroupRows",
-                      "type": "button",
-                      "label": "S8 グループ解除",
-                      "icons": [
-                        {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XUngroupRows-16.png"
-                        },
-                        {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XUngroupRows-32.png"
-                        },
-                        {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XUngroupRows-80.png"
-                        }
-                      ],
-                      "supertip": {
-                        "title": "グループ解除",
-                        "description": "選択した行/列のグループを解除　⌥ → Y → S8　⌃⌥U　⌃⌥P → UG"
-                      },
-                      "actionId": "R_XUngroupRows",
-                      "keytip": "S8"
+                      ]
                     }
                   ]
                 },
@@ -1556,9 +1686,9 @@
                       "keytip": "9"
                     },
                     {
-                      "id": "B_XAIExplain",
-                      "type": "button",
-                      "label": "T3 AI: 数式を説明",
+                      "id": "M_xTools",
+                      "type": "menu",
+                      "label": "T ツール ▾",
                       "icons": [
                         {
                           "size": 16,
@@ -1574,61 +1704,87 @@
                         }
                       ],
                       "supertip": {
-                        "title": "AI: 数式を説明",
-                        "description": "アクティブセルの数式が何を計算しているかを、AI が日本語で説明（ローカルの Bedrock を使う）　⌥ → Y → T3　⌃⌥P → QX"
+                        "title": "ツール",
+                        "description": "AI: 数式を説明・AI: 表を要約・ヒントパネル　⌥ → Y → T → 番号"
                       },
-                      "actionId": "R_XAIExplain",
-                      "keytip": "T3"
-                    },
-                    {
-                      "id": "B_XAISummary",
-                      "type": "button",
-                      "label": "T4 AI: 表を要約",
-                      "icons": [
+                      "keytip": "T",
+                      "items": [
                         {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XAISummary-16.png"
+                          "id": "B_XAIExplain",
+                          "label": "AI: 数式を説明",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XAIExplain-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XAIExplain-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XAIExplain-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "AI: 数式を説明",
+                            "description": "アクティブセルの数式が何を計算しているかを、AI が日本語で説明（ローカルの Bedrock を使う）　⌥ → Y → T3　⌃⌥P → QX"
+                          },
+                          "actionId": "R_XAIExplain",
+                          "keytip": "3",
+                          "type": "menuItem"
                         },
                         {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XAISummary-32.png"
+                          "id": "B_XAISummary",
+                          "label": "AI: 表を要約",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XAISummary-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XAISummary-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XAISummary-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "AI: 表を要約",
+                            "description": "選択した表の傾向・目立つ点を、AI が 3 行で要約（ローカルの Bedrock を使う）　⌥ → Y → T4　⌃⌥P → QS"
+                          },
+                          "actionId": "R_XAISummary",
+                          "keytip": "4",
+                          "type": "menuItem"
                         },
                         {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XAISummary-80.png"
+                          "id": "B_XPane",
+                          "label": "ヒントパネル",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XPane-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XPane-32.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/XPane-80.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "ヒントパネル",
+                            "description": "選択に応じて使えるショートカットを表示するパネルを開く　⌥ → Y → T5　⌃⌥I　⌃⌥P → HP"
+                          },
+                          "actionId": "R_XPane",
+                          "keytip": "5",
+                          "type": "menuItem"
                         }
-                      ],
-                      "supertip": {
-                        "title": "AI: 表を要約",
-                        "description": "選択した表の傾向・目立つ点を、AI が 3 行で要約（ローカルの Bedrock を使う）　⌥ → Y → T4　⌃⌥P → QS"
-                      },
-                      "actionId": "R_XAISummary",
-                      "keytip": "T4"
-                    },
-                    {
-                      "id": "B_XPane",
-                      "type": "button",
-                      "label": "T5 ヒントパネル",
-                      "icons": [
-                        {
-                          "size": 16,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XPane-16.png"
-                        },
-                        {
-                          "size": 32,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XPane-32.png"
-                        },
-                        {
-                          "size": 80,
-                          "url": "https://sgymdik.github.io/slidekit/assets/XPane-80.png"
-                        }
-                      ],
-                      "supertip": {
-                        "title": "ヒントパネル",
-                        "description": "選択に応じて使えるショートカットを表示するパネルを開く　⌥ → Y → T5　⌃⌥I　⌃⌥P → HP"
-                      },
-                      "actionId": "R_XPane",
-                      "keytip": "T5"
+                      ]
                     }
                   ]
                 }

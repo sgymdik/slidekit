@@ -50,6 +50,8 @@ def fold(path):
                     item["type"] = "menuItem"
                     item["label"] = re.sub(rf"^{k} ", "", c["label"])
                     item["keytip"] = mt.group(2)
+                    # Mac draws menu items at the 80px image size; use the 32px art there
+                    item["icons"] = [dict(i, url=i["url"].replace("-80.png", "-32.png")) for i in c["icons"]]
                     folded.append(item)
                 if not folded:
                     continue

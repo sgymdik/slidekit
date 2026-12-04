@@ -19,7 +19,7 @@ INSTALL=1
 [[ -d "$DIST" ]] || { echo "not found: $DIST (run the SlideKit local installer first)" >&2; exit 1; }
 
 # static files: copy as-is
-for f in taskpane.html taskpane.js dialog.html dialog.js style.css commands-ppt.json commands-xl.json shortcuts-ppt.json shortcuts-xl.json; do
+for f in taskpane.html taskpane.js extras.js dialog.html dialog.js style.css commands-ppt.json commands-xl.json shortcuts-ppt.json shortcuts-xl.json; do
   [[ -f "$ROOT/$f" ]] && cp "$ROOT/$f" "$DIST/$f"
 done
 rsync -a --delete "$ROOT/assets/" "$DIST/assets/"

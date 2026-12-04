@@ -1,0 +1,43 @@
+{
+  "title": "システム概要",
+  "message": "業務要件からシステムの全体構成を検討し、商談/見積に関わる機能配置を定義",
+  "zones": [
+    { "id": "inet", "label": "インターネット", "kind": "internet", "cols": 2 },
+    { "id": "closed", "label": "閉域網", "kind": "closed", "cols": 3 }
+  ],
+  "systems": [
+    { "id": "sfdc", "name": "Salesforce（SFDC）", "status": "new", "zone": "inet", "col": 0, "row": 0, "desc": "商談・ケース管理",
+      "items": [
+        ["func", "チケット管理"], ["data", "ケース情報"],
+        ["func", "商談管理"], ["data", "商談情報"],
+        ["func", "新お客さまポータル"], ["data", "見積情報"]
+      ], "item_cols": 2 },
+    { "id": "mule", "name": "Mulesoft", "status": "new", "zone": "inet", "col": 1, "row": 0, "desc": "API 連携",
+      "items": [["note", "簡易見積情報取得 CPQ→SFDC"], ["note", "商談作成・商品情報 SFDC→Denodo"]] },
+    { "id": "mid", "name": "新ミドル-見積", "status": "new", "zone": "inet", "col": 0, "row": 1, "desc": "見積・プランニング（見積の作成・管理）",
+      "items": [["func", "見積管理"], ["data", "見積"], ["data", "見積基本条件"], ["data", "…（その他データ）"]] },
+    { "id": "denodo", "name": "Denodo", "status": "new", "zone": "closed", "col": 0, "row": 0, "desc": "データ仮想化",
+      "items": [["view", "CPQ 算定情報"], ["view", "CPQ 見積情報"], ["view", "CPQ 顧客情報"]] },
+    { "id": "base", "name": "新ミドル-基盤", "status": "new", "zone": "closed", "col": 0, "row": 1, "desc": "システム共通基盤",
+      "items": [["func", "帳票管理"], ["func", "認可基盤"], ["data", "共通マスタ"]], "item_cols": 3 },
+    { "id": "cpq", "name": "CPQ", "status": "current", "zone": "closed", "col": 1, "row": 0, "desc": "見積算定・契約情報",
+      "items": [["data", "CPQ 見積先"], ["func", "料金算定・見積書作成"], ["data", "CPQ 算定情報"], ["data", "CPQ 見積情報"], ["data", "CPQ 顧客情報"]] },
+    { "id": "map", "name": "位置情報管理メニュー", "status": "current", "zone": "closed", "col": 2, "row": 0, "desc": "アプローチマップの作成",
+      "items": [["func", "アプローチマップ作成"]] },
+    { "id": "mss", "name": "MSS", "status": "current", "zone": "closed", "col": 2, "row": 0, "desc": "契約条件登録・契約コード発行",
+      "items": [["func", "契約条件登録"], ["data", "契約・顧客"]] },
+    { "id": "doc", "name": "契約文書作成システム", "status": "current", "zone": "closed", "col": 2, "row": 1, "desc": "契約書・申込書の作成",
+      "items": [["func", "契約書作成"]] }
+  ],
+  "links": [
+    { "from": "mule", "to": "cpq", "via": "mulesoft", "line": "request", "label": "簡易見積情報取得" },
+    { "from": "sfdc", "to": "mid", "via": "api", "line": "response", "label": "商談情報", "num": [1] },
+    { "from": "mid", "to": "sfdc", "via": "api", "line": "response", "label": "見積提示", "num": [10] },
+    { "from": "mid", "to": "denodo", "via": "denodo", "line": "request", "num": [2, 5] },
+    { "from": "denodo", "to": "cpq", "via": "jdbc", "line": "request" },
+    { "from": "cpq", "to": "mss", "via": "mq", "line": "response", "label": "MQ" },
+    { "from": "cpq", "to": "doc", "via": "mq", "line": "response", "label": "MQ" },
+    { "from": "base", "to": "mid", "via": "api", "line": "response", "num": [4, 7] }
+  ],
+  "legend": true
+}

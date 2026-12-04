@@ -795,6 +795,84 @@ def XAISummary(p):
     p.spark()
 
 
+# ================= Extras (2026-12) =================
+@icon
+def TableTidy(p):
+    p.box(3, 4, 29, 28, NAVY, 2); p.rect(3, 4, 29, 10)
+    p.line([(12, 10), (12, 28)], NAVY, 1.5); p.line([(20.5, 10), (20.5, 28)], NAVY, 1.5)
+    p.line([(3, 22), (29, 22)], ORANGE, 2.5)
+
+
+@icon
+def NumberUnits(p):
+    p.text(10, 11, "000", 8, LIGHT); p.line([(3, 11), (17, 11)], RED, 1.5)
+    p.arrow(10, 17, 10, 24, head=3.5); p.text(23, 22, "百万", 8.5, NAVY, jp=True)
+
+
+@icon
+def CagrArrow(p):
+    p.rect(4, 20, 10, 29, LIGHT); p.rect(22, 11, 28, 29)
+    p.line([(7, 15), (7, 6), (25, 6)], NAVY, 1.5); p.arrow(25, 6, 25, 9, head=3.5)
+    p.text(16, 13, "%", 9, ORANGE)
+
+
+@icon
+def MatrixLayout(p):
+    for x in (3, 12.5, 22):
+        for y in (4, 13.5, 23):
+            p.rect(x, y, x + 7, y + 6.5)
+    p.line([(1, 30.5), (31, 30.5)], ORANGE, 1.5)
+
+
+@icon
+def ConnectArrow(p):
+    p.rect(2, 3, 12, 11); p.rect(20, 21, 30, 29)
+    p.line([(7, 11), (7, 25), (16, 25)], ORANGE, 2); p.arrow(14, 25, 19, 25, head=4)
+
+
+@icon
+def OverflowCheck(p):
+    p.box(2, 5, 24, 27, NAVY, 2); p.rect(15, 13, 30, 22, ORANGE)
+
+
+@icon
+def TitleOutline(p):
+    for i, y in enumerate((5, 13, 21)):
+        p.rect(3, y, 9, y + 5, ORANGE if i == 1 else NAVY); p.line([(12, y + 2.5), (29, y + 2.5)], NAVY, 2.5)
+    p.spark(cx=26, cy=27, r=4)
+
+
+@icon
+def SourceUnify(p):
+    p.box(3, 3, 29, 29, NAVY, 2); p.line([(7, 24), (19, 24)], ORANGE, 2.5); p.text(9, 13, "出典", 7.5, NAVY, jp=True)
+
+
+@icon
+def PageMarkCheck(p):
+    p.box(3, 3, 29, 29, NAVY, 2); p.rect(20, 21, 27, 27, ORANGE); p.text(23.5, 24, "1", 6, WHITE)
+    p.line([(7, 24), (15, 24)], LIGHT, 2)
+
+
+@icon
+def SelectSameType(p):
+    p.text(9, 9, "T", 10, NAVY); p.text(23, 9, "T", 10, NAVY)
+    p.dashed(2, 2, 16, 16, ORANGE); p.dashed(16, 2, 30, 16, ORANGE); p.rect(6, 20, 26, 28, LIGHT)
+
+
+@icon
+def SelectionInfo(p):
+    p.dashed(3, 3, 19, 19, NAVY); p.rect(6, 6, 16, 16)
+    p.text(24, 25, "i", 12, ORANGE)
+
+
+@icon
+def SystemDiagram(p):
+    p.rect(2, 3, 13, 7); p.box(2, 3, 13, 13, NAVY, 1.5); p.rect(19, 3, 30, 7); p.box(19, 3, 30, 13, NAVY, 1.5)
+    p.ellipse(9, 19, 23, 23, WHITE, LIGHT, 1.5); p.rect(9, 21, 23, 27, WHITE); p.line([(9, 21), (9, 27)], LIGHT, 1.5); p.line([(23, 21), (23, 27)], LIGHT, 1.5)
+    p.d.arc([*p.P(9, 25), *p.P(23, 29)], 0, 180, fill=LIGHT, width=p.w(1.5))
+    p.arrow(13, 8, 18, 8, head=3); p.spark(cx=27, cy=25, r=4)
+
+
 def render(name, px):
     p = Pen(px if px != 16 else 32)  # draw 16 at 32-grid then downsample with bolder strokes
     if px == 16:

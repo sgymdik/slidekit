@@ -1,0 +1,43 @@
+{
+  "name": "acn-purple",
+  "note": "Design system for system-architecture slides. Taken from サンプル.pptx slide 6. AI never chooses colors or positions; it only picks token names below.",
+  "font": "Meiryo UI",
+  "slide": { "width_pt": 960, "height_pt": 540, "margin_pt": 30, "top_pt": 112 },
+  "color": {
+    "header": "632E62",
+    "accent": "92278F",
+    "text": "000000",
+    "subtext": "404040",
+    "border": "404040",
+    "zone_internet": "F3EAFB",
+    "zone_closed": "F3F3F3",
+    "data": "45A5ED",
+    "white": "FFFFFF"
+  },
+  "size": {
+    "title_pt": 11, "body_pt": 9, "small_pt": 8,
+    "header_h": 22, "desc_h": 13, "item_h": 24, "item_gap": 6, "pad": 8,
+    "badge_w": 50, "badge_h": 12, "num_d": 13, "col_gap": 22, "row_gap": 14
+  },
+  "status": {
+    "new":     { "label": "新システム" },
+    "current": { "label": "現行システム" }
+  },
+  "item": {
+    "func": { "shape": "rect", "label": "機能・処理", "gear": true },
+    "data": { "shape": "can", "label": "データ（実体）" },
+    "view": { "shape": "can", "dash": true, "label": "VIEW（仮想）" },
+    "note": { "shape": "text", "label": "補足" }
+  },
+  "link": {
+    "mulesoft": { "color": "5982DB", "label": "Mulesoft API" },
+    "denodo":   { "color": "F47920", "label": "Denodo API" },
+    "jdbc":     { "color": "92278F", "label": "JDBC" },
+    "api":      { "color": "1F1F47", "label": "API・DB 参照" },
+    "mq":       { "color": "595959", "label": "MQ" }
+  },
+  "line": {
+    "request":  { "dash": true,  "label": "破線＝要求" },
+    "response": { "dash": false, "label": "実線＝データ（応答）" }
+  }
+}

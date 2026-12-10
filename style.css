@@ -90,3 +90,10 @@ textarea { font-family: ui-monospace, Menlo, monospace; font-size: 12px; tab-siz
 .cheat td { padding: 3px 4px; border-bottom: 1px solid var(--line); }
 .cheat td:nth-child(2), .cheat td:nth-child(3) { text-align: right; white-space: nowrap; }
 .cheat #q { margin-bottom: 8px; }
+
+/* ── 揃え系のアイコンバー（タスクペイン上部） ── */
+.ibar { display: flex; flex-wrap: wrap; gap: 2px; margin-bottom: 4px; }
+.ibar + .ibar { border-top: 1px solid var(--line); padding-top: 4px; }
+.cmd.icon { width: 24px; height: 24px; padding: 3px; justify-content: center; flex: none; }
+.cmd.icon img { width: 16px; height: 16px; display: block; }
+@media (prefers-color-scheme: dark) { .cmd.icon img { filter: invert(1) hue-rotate(180deg); } }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.30/MicrosoftTeams.schema.json",
   "manifestVersion": "1.30",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "id": "ea7d314e-45c3-40f6-9561-9ff8cfb9b9ee",
   "developer": {
     "name": "SlideKit",
@@ -876,9 +876,8 @@
                       "keytip": "2"
                     },
                     {
-                      "id": "M_pAlign",
-                      "type": "menu",
-                      "label": "A 揃え ▾",
+                      "id": "B_AlignRight",
+                      "label": "右揃え",
                       "icons": [
                         {
                           "size": 16,
@@ -894,112 +893,87 @@
                         }
                       ],
                       "supertip": {
-                        "title": "揃え",
-                        "description": "右揃え・下揃え・左右中央・上下中央　⌥ → Y → A → 番号"
+                        "title": "右揃え",
+                        "description": "選択図形の右端を揃える　⌥ → Y → A2"
                       },
-                      "keytip": "A",
-                      "items": [
+                      "actionId": "R_AlignRight",
+                      "keytip": "A2",
+                      "type": "button"
+                    },
+                    {
+                      "id": "B_AlignBottom",
+                      "label": "下揃え",
+                      "icons": [
                         {
-                          "id": "B_AlignRight",
-                          "label": "右揃え",
-                          "icons": [
-                            {
-                              "size": 16,
-                              "url": "https://sgymdik.github.io/slidekit/assets/AlignRight-16.png"
-                            },
-                            {
-                              "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/AlignRight-m.png"
-                            },
-                            {
-                              "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/AlignRight-m.png"
-                            }
-                          ],
-                          "supertip": {
-                            "title": "右揃え",
-                            "description": "選択図形の右端を揃える　⌥ → Y → A2　⌃⇧→　⌃⌥P → AR"
-                          },
-                          "actionId": "R_AlignRight",
-                          "keytip": "2",
-                          "type": "menuItem"
+                          "size": 16,
+                          "url": "https://sgymdik.github.io/slidekit/assets/AlignBottom-16.png"
                         },
                         {
-                          "id": "B_AlignBottom",
-                          "label": "下揃え",
-                          "icons": [
-                            {
-                              "size": 16,
-                              "url": "https://sgymdik.github.io/slidekit/assets/AlignBottom-16.png"
-                            },
-                            {
-                              "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/AlignBottom-m.png"
-                            },
-                            {
-                              "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/AlignBottom-m.png"
-                            }
-                          ],
-                          "supertip": {
-                            "title": "下揃え",
-                            "description": "選択図形の下端を揃える　⌥ → Y → A4　⌃⇧↓　⌃⌥P → AB"
-                          },
-                          "actionId": "R_AlignBottom",
-                          "keytip": "4",
-                          "type": "menuItem"
+                          "size": 32,
+                          "url": "https://sgymdik.github.io/slidekit/assets/AlignBottom-32.png"
                         },
                         {
-                          "id": "B_AlignCenter",
-                          "label": "左右中央",
-                          "icons": [
-                            {
-                              "size": 16,
-                              "url": "https://sgymdik.github.io/slidekit/assets/AlignCenter-16.png"
-                            },
-                            {
-                              "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/AlignCenter-m.png"
-                            },
-                            {
-                              "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/AlignCenter-m.png"
-                            }
-                          ],
-                          "supertip": {
-                            "title": "左右中央",
-                            "description": "選択図形の左右中央を揃える　⌥ → Y → A5　⌃⌥C　⌃⌥P → AC"
-                          },
-                          "actionId": "R_AlignCenter",
-                          "keytip": "5",
-                          "type": "menuItem"
-                        },
-                        {
-                          "id": "B_AlignMiddle",
-                          "label": "上下中央",
-                          "icons": [
-                            {
-                              "size": 16,
-                              "url": "https://sgymdik.github.io/slidekit/assets/AlignMiddle-16.png"
-                            },
-                            {
-                              "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/AlignMiddle-m.png"
-                            },
-                            {
-                              "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/AlignMiddle-m.png"
-                            }
-                          ],
-                          "supertip": {
-                            "title": "上下中央",
-                            "description": "選択図形の上下中央を揃える　⌥ → Y → A6　⌃⌥M　⌃⌥P → AM"
-                          },
-                          "actionId": "R_AlignMiddle",
-                          "keytip": "6",
-                          "type": "menuItem"
+                          "size": 80,
+                          "url": "https://sgymdik.github.io/slidekit/assets/AlignBottom-80.png"
                         }
-                      ]
+                      ],
+                      "supertip": {
+                        "title": "下揃え",
+                        "description": "選択図形の下端を揃える　⌥ → Y → A4"
+                      },
+                      "actionId": "R_AlignBottom",
+                      "keytip": "A4",
+                      "type": "button"
+                    },
+                    {
+                      "id": "B_AlignCenter",
+                      "label": "左右中央",
+                      "icons": [
+                        {
+                          "size": 16,
+                          "url": "https://sgymdik.github.io/slidekit/assets/AlignCenter-16.png"
+                        },
+                        {
+                          "size": 32,
+                          "url": "https://sgymdik.github.io/slidekit/assets/AlignCenter-32.png"
+                        },
+                        {
+                          "size": 80,
+                          "url": "https://sgymdik.github.io/slidekit/assets/AlignCenter-80.png"
+                        }
+                      ],
+                      "supertip": {
+                        "title": "左右中央",
+                        "description": "選択図形の左右中央を揃える　⌥ → Y → A5"
+                      },
+                      "actionId": "R_AlignCenter",
+                      "keytip": "A5",
+                      "type": "button"
+                    },
+                    {
+                      "id": "B_AlignMiddle",
+                      "label": "上下中央",
+                      "icons": [
+                        {
+                          "size": 16,
+                          "url": "https://sgymdik.github.io/slidekit/assets/AlignMiddle-16.png"
+                        },
+                        {
+                          "size": 32,
+                          "url": "https://sgymdik.github.io/slidekit/assets/AlignMiddle-32.png"
+                        },
+                        {
+                          "size": 80,
+                          "url": "https://sgymdik.github.io/slidekit/assets/AlignMiddle-80.png"
+                        }
+                      ],
+                      "supertip": {
+                        "title": "上下中央",
+                        "description": "選択図形の上下中央を揃える　⌥ → Y → A6"
+                      },
+                      "actionId": "R_AlignMiddle",
+                      "keytip": "A6",
+                      "type": "button"
                     }
                   ]
                 },
@@ -1022,9 +996,8 @@
                   ],
                   "controls": [
                     {
-                      "id": "M_pSlide",
-                      "type": "menu",
-                      "label": "E スライド基準 ▾",
+                      "id": "B_SlideCenterH",
+                      "label": "スライド水平中央",
                       "icons": [
                         {
                           "size": 16,
@@ -1040,162 +1013,137 @@
                         }
                       ],
                       "supertip": {
-                        "title": "スライド基準",
-                        "description": "スライド水平中央・スライド垂直中央・スライド左端へ・スライド右端へ・スライド上端へ・スライド下端へ　⌥ → Y → E → 番号"
+                        "title": "スライド水平中央",
+                        "description": "選択範囲全体をスライドの左右中央へ（相対位置は維持）　⌥ → Y → E1"
                       },
-                      "keytip": "E",
-                      "items": [
+                      "actionId": "R_SlideCenterH",
+                      "keytip": "E1",
+                      "type": "button"
+                    },
+                    {
+                      "id": "B_SlideCenterV",
+                      "label": "スライド垂直中央",
+                      "icons": [
                         {
-                          "id": "B_SlideCenterH",
-                          "label": "スライド水平中央",
-                          "icons": [
-                            {
-                              "size": 16,
-                              "url": "https://sgymdik.github.io/slidekit/assets/SlideCenterH-16.png"
-                            },
-                            {
-                              "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/SlideCenterH-m.png"
-                            },
-                            {
-                              "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/SlideCenterH-m.png"
-                            }
-                          ],
-                          "supertip": {
-                            "title": "スライド水平中央",
-                            "description": "選択範囲全体をスライドの左右中央へ（相対位置は維持）　⌥ → Y → E1　⌃⌥⇧C　⌃⌥P → SC"
-                          },
-                          "actionId": "R_SlideCenterH",
-                          "keytip": "1",
-                          "type": "menuItem"
+                          "size": 16,
+                          "url": "https://sgymdik.github.io/slidekit/assets/SlideCenterV-16.png"
                         },
                         {
-                          "id": "B_SlideCenterV",
-                          "label": "スライド垂直中央",
-                          "icons": [
-                            {
-                              "size": 16,
-                              "url": "https://sgymdik.github.io/slidekit/assets/SlideCenterV-16.png"
-                            },
-                            {
-                              "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/SlideCenterV-m.png"
-                            },
-                            {
-                              "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/SlideCenterV-m.png"
-                            }
-                          ],
-                          "supertip": {
-                            "title": "スライド垂直中央",
-                            "description": "選択範囲全体をスライドの上下中央へ　⌥ → Y → E2　⌃⌥⇧M　⌃⌥P → SM"
-                          },
-                          "actionId": "R_SlideCenterV",
-                          "keytip": "2",
-                          "type": "menuItem"
+                          "size": 32,
+                          "url": "https://sgymdik.github.io/slidekit/assets/SlideCenterV-32.png"
                         },
                         {
-                          "id": "B_SnapLeft",
-                          "label": "スライド左端へ",
-                          "icons": [
-                            {
-                              "size": 16,
-                              "url": "https://sgymdik.github.io/slidekit/assets/SnapLeft-16.png"
-                            },
-                            {
-                              "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/SnapLeft-m.png"
-                            },
-                            {
-                              "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/SnapLeft-m.png"
-                            }
-                          ],
-                          "supertip": {
-                            "title": "スライド左端へ",
-                            "description": "選択範囲をスライドの左マージン（設定値）へ寄せる　⌥ → Y → E3　⌃⌥⇧←　⌃⌥P → SL"
-                          },
-                          "actionId": "R_SnapLeft",
-                          "keytip": "3",
-                          "type": "menuItem"
-                        },
-                        {
-                          "id": "B_SnapRight",
-                          "label": "スライド右端へ",
-                          "icons": [
-                            {
-                              "size": 16,
-                              "url": "https://sgymdik.github.io/slidekit/assets/SnapRight-16.png"
-                            },
-                            {
-                              "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/SnapRight-m.png"
-                            },
-                            {
-                              "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/SnapRight-m.png"
-                            }
-                          ],
-                          "supertip": {
-                            "title": "スライド右端へ",
-                            "description": "選択範囲をスライドの右マージンへ寄せる　⌥ → Y → E4　⌃⌥⇧→　⌃⌥P → SR"
-                          },
-                          "actionId": "R_SnapRight",
-                          "keytip": "4",
-                          "type": "menuItem"
-                        },
-                        {
-                          "id": "B_SnapTop",
-                          "label": "スライド上端へ",
-                          "icons": [
-                            {
-                              "size": 16,
-                              "url": "https://sgymdik.github.io/slidekit/assets/SnapTop-16.png"
-                            },
-                            {
-                              "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/SnapTop-m.png"
-                            },
-                            {
-                              "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/SnapTop-m.png"
-                            }
-                          ],
-                          "supertip": {
-                            "title": "スライド上端へ",
-                            "description": "選択範囲をスライドの上マージンへ寄せる　⌥ → Y → E5　⌃⌥⇧↑　⌃⌥P → ST"
-                          },
-                          "actionId": "R_SnapTop",
-                          "keytip": "5",
-                          "type": "menuItem"
-                        },
-                        {
-                          "id": "B_SnapBottom",
-                          "label": "スライド下端へ",
-                          "icons": [
-                            {
-                              "size": 16,
-                              "url": "https://sgymdik.github.io/slidekit/assets/SnapBottom-16.png"
-                            },
-                            {
-                              "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/SnapBottom-m.png"
-                            },
-                            {
-                              "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/SnapBottom-m.png"
-                            }
-                          ],
-                          "supertip": {
-                            "title": "スライド下端へ",
-                            "description": "選択範囲をスライドの下マージンへ寄せる　⌥ → Y → E6　⌃⌥⇧↓　⌃⌥P → SB"
-                          },
-                          "actionId": "R_SnapBottom",
-                          "keytip": "6",
-                          "type": "menuItem"
+                          "size": 80,
+                          "url": "https://sgymdik.github.io/slidekit/assets/SlideCenterV-80.png"
                         }
-                      ]
+                      ],
+                      "supertip": {
+                        "title": "スライド垂直中央",
+                        "description": "選択範囲全体をスライドの上下中央へ　⌥ → Y → E2"
+                      },
+                      "actionId": "R_SlideCenterV",
+                      "keytip": "E2",
+                      "type": "button"
+                    },
+                    {
+                      "id": "B_SnapLeft",
+                      "label": "スライド左端へ",
+                      "icons": [
+                        {
+                          "size": 16,
+                          "url": "https://sgymdik.github.io/slidekit/assets/SnapLeft-16.png"
+                        },
+                        {
+                          "size": 32,
+                          "url": "https://sgymdik.github.io/slidekit/assets/SnapLeft-32.png"
+                        },
+                        {
+                          "size": 80,
+                          "url": "https://sgymdik.github.io/slidekit/assets/SnapLeft-80.png"
+                        }
+                      ],
+                      "supertip": {
+                        "title": "スライド左端へ",
+                        "description": "選択範囲をスライドの左マージン（設定値）へ寄せる　⌥ → Y → E3"
+                      },
+                      "actionId": "R_SnapLeft",
+                      "keytip": "E3",
+                      "type": "button"
+                    },
+                    {
+                      "id": "B_SnapRight",
+                      "label": "スライド右端へ",
+                      "icons": [
+                        {
+                          "size": 16,
+                          "url": "https://sgymdik.github.io/slidekit/assets/SnapRight-16.png"
+                        },
+                        {
+                          "size": 32,
+                          "url": "https://sgymdik.github.io/slidekit/assets/SnapRight-32.png"
+                        },
+                        {
+                          "size": 80,
+                          "url": "https://sgymdik.github.io/slidekit/assets/SnapRight-80.png"
+                        }
+                      ],
+                      "supertip": {
+                        "title": "スライド右端へ",
+                        "description": "選択範囲をスライドの右マージンへ寄せる　⌥ → Y → E4"
+                      },
+                      "actionId": "R_SnapRight",
+                      "keytip": "E4",
+                      "type": "button"
+                    },
+                    {
+                      "id": "B_SnapTop",
+                      "label": "スライド上端へ",
+                      "icons": [
+                        {
+                          "size": 16,
+                          "url": "https://sgymdik.github.io/slidekit/assets/SnapTop-16.png"
+                        },
+                        {
+                          "size": 32,
+                          "url": "https://sgymdik.github.io/slidekit/assets/SnapTop-32.png"
+                        },
+                        {
+                          "size": 80,
+                          "url": "https://sgymdik.github.io/slidekit/assets/SnapTop-80.png"
+                        }
+                      ],
+                      "supertip": {
+                        "title": "スライド上端へ",
+                        "description": "選択範囲をスライドの上マージンへ寄せる　⌥ → Y → E5"
+                      },
+                      "actionId": "R_SnapTop",
+                      "keytip": "E5",
+                      "type": "button"
+                    },
+                    {
+                      "id": "B_SnapBottom",
+                      "label": "スライド下端へ",
+                      "icons": [
+                        {
+                          "size": 16,
+                          "url": "https://sgymdik.github.io/slidekit/assets/SnapBottom-16.png"
+                        },
+                        {
+                          "size": 32,
+                          "url": "https://sgymdik.github.io/slidekit/assets/SnapBottom-32.png"
+                        },
+                        {
+                          "size": 80,
+                          "url": "https://sgymdik.github.io/slidekit/assets/SnapBottom-80.png"
+                        }
+                      ],
+                      "supertip": {
+                        "title": "スライド下端へ",
+                        "description": "選択範囲をスライドの下マージンへ寄せる　⌥ → Y → E6"
+                      },
+                      "actionId": "R_SnapBottom",
+                      "keytip": "E6",
+                      "type": "button"
                     }
                   ]
                 },
@@ -1293,9 +1241,8 @@
                       "keytip": "5"
                     },
                     {
-                      "id": "M_pSize",
-                      "type": "menu",
-                      "label": "S 均等・サイズ ▾",
+                      "id": "B_MatchWidth",
+                      "label": "幅を揃える",
                       "icons": [
                         {
                           "size": 16,
@@ -1311,87 +1258,62 @@
                         }
                       ],
                       "supertip": {
-                        "title": "均等・サイズ",
-                        "description": "幅を揃える・高さを揃える・倍率で拡大縮小　⌥ → Y → S → 番号"
+                        "title": "幅を揃える",
+                        "description": "基準図形（最初に選んだ図形）の幅に揃える　⌥ → Y → S3"
                       },
-                      "keytip": "S",
-                      "items": [
+                      "actionId": "R_MatchWidth",
+                      "keytip": "S3",
+                      "type": "button"
+                    },
+                    {
+                      "id": "B_MatchHeight",
+                      "label": "高さを揃える",
+                      "icons": [
                         {
-                          "id": "B_MatchWidth",
-                          "label": "幅を揃える",
-                          "icons": [
-                            {
-                              "size": 16,
-                              "url": "https://sgymdik.github.io/slidekit/assets/MatchWidth-16.png"
-                            },
-                            {
-                              "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/MatchWidth-m.png"
-                            },
-                            {
-                              "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/MatchWidth-m.png"
-                            }
-                          ],
-                          "supertip": {
-                            "title": "幅を揃える",
-                            "description": "基準図形（最初に選んだ図形）の幅に揃える　⌥ → Y → S3　⌃⌥W　⌃⌥P → MW"
-                          },
-                          "actionId": "R_MatchWidth",
-                          "keytip": "3",
-                          "type": "menuItem"
+                          "size": 16,
+                          "url": "https://sgymdik.github.io/slidekit/assets/MatchHeight-16.png"
                         },
                         {
-                          "id": "B_MatchHeight",
-                          "label": "高さを揃える",
-                          "icons": [
-                            {
-                              "size": 16,
-                              "url": "https://sgymdik.github.io/slidekit/assets/MatchHeight-16.png"
-                            },
-                            {
-                              "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/MatchHeight-m.png"
-                            },
-                            {
-                              "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/MatchHeight-m.png"
-                            }
-                          ],
-                          "supertip": {
-                            "title": "高さを揃える",
-                            "description": "基準図形の高さに揃える　⌥ → Y → S4　⌃⌥E　⌃⌥P → ME"
-                          },
-                          "actionId": "R_MatchHeight",
-                          "keytip": "4",
-                          "type": "menuItem"
+                          "size": 32,
+                          "url": "https://sgymdik.github.io/slidekit/assets/MatchHeight-32.png"
                         },
                         {
-                          "id": "B_Scale",
-                          "label": "倍率で拡大縮小",
-                          "icons": [
-                            {
-                              "size": 16,
-                              "url": "https://sgymdik.github.io/slidekit/assets/Scale-16.png"
-                            },
-                            {
-                              "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/Scale-m.png"
-                            },
-                            {
-                              "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/Scale-m.png"
-                            }
-                          ],
-                          "supertip": {
-                            "title": "倍率で拡大縮小",
-                            "description": "中心を保って指定 % で拡大縮小（文字サイズも追従）　⌥ → Y → S6　⌃⌥P → SZ"
-                          },
-                          "actionId": "R_Scale",
-                          "keytip": "6",
-                          "type": "menuItem"
+                          "size": 80,
+                          "url": "https://sgymdik.github.io/slidekit/assets/MatchHeight-80.png"
                         }
-                      ]
+                      ],
+                      "supertip": {
+                        "title": "高さを揃える",
+                        "description": "基準図形の高さに揃える　⌥ → Y → S4"
+                      },
+                      "actionId": "R_MatchHeight",
+                      "keytip": "S4",
+                      "type": "button"
+                    },
+                    {
+                      "id": "B_Scale",
+                      "label": "倍率で拡大縮小",
+                      "icons": [
+                        {
+                          "size": 16,
+                          "url": "https://sgymdik.github.io/slidekit/assets/Scale-16.png"
+                        },
+                        {
+                          "size": 32,
+                          "url": "https://sgymdik.github.io/slidekit/assets/Scale-32.png"
+                        },
+                        {
+                          "size": 80,
+                          "url": "https://sgymdik.github.io/slidekit/assets/Scale-80.png"
+                        }
+                      ],
+                      "supertip": {
+                        "title": "倍率で拡大縮小",
+                        "description": "中心を保って指定 % で拡大縮小（文字サイズも追従）　⌥ → Y → S6"
+                      },
+                      "actionId": "R_Scale",
+                      "keytip": "S6",
+                      "type": "button"
                     }
                   ]
                 },
@@ -1414,9 +1336,8 @@
                   ],
                   "controls": [
                     {
-                      "id": "M_pStretch",
-                      "type": "menu",
-                      "label": "X 間隔・伸縮 ▾",
+                      "id": "B_GapH",
+                      "label": "横間隔を指定",
                       "icons": [
                         {
                           "size": 16,
@@ -1432,162 +1353,137 @@
                         }
                       ],
                       "supertip": {
-                        "title": "間隔・伸縮",
-                        "description": "横間隔を指定・縦間隔を指定・左端まで伸ばす・右端まで伸ばす・上端まで伸ばす・下端まで伸ばす　⌥ → Y → X → 番号"
+                        "title": "横間隔を指定",
+                        "description": "左から順に、指定した pt 間隔で並べ直す（既定は設定の「標準間隔」）　⌥ → Y → X1"
                       },
-                      "keytip": "X",
-                      "items": [
+                      "actionId": "R_GapH",
+                      "keytip": "X1",
+                      "type": "button"
+                    },
+                    {
+                      "id": "B_GapV",
+                      "label": "縦間隔を指定",
+                      "icons": [
                         {
-                          "id": "B_GapH",
-                          "label": "横間隔を指定",
-                          "icons": [
-                            {
-                              "size": 16,
-                              "url": "https://sgymdik.github.io/slidekit/assets/GapH-16.png"
-                            },
-                            {
-                              "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/GapH-m.png"
-                            },
-                            {
-                              "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/GapH-m.png"
-                            }
-                          ],
-                          "supertip": {
-                            "title": "横間隔を指定",
-                            "description": "左から順に、指定した pt 間隔で並べ直す（既定は設定の「標準間隔」）　⌥ → Y → X1　⌃⌥⇧H　⌃⌥P → GH"
-                          },
-                          "actionId": "R_GapH",
-                          "keytip": "1",
-                          "type": "menuItem"
+                          "size": 16,
+                          "url": "https://sgymdik.github.io/slidekit/assets/GapV-16.png"
                         },
                         {
-                          "id": "B_GapV",
-                          "label": "縦間隔を指定",
-                          "icons": [
-                            {
-                              "size": 16,
-                              "url": "https://sgymdik.github.io/slidekit/assets/GapV-16.png"
-                            },
-                            {
-                              "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/GapV-m.png"
-                            },
-                            {
-                              "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/GapV-m.png"
-                            }
-                          ],
-                          "supertip": {
-                            "title": "縦間隔を指定",
-                            "description": "上から順に、指定 pt 間隔で並べ直す　⌥ → Y → X2　⌃⌥⇧V　⌃⌥P → GV"
-                          },
-                          "actionId": "R_GapV",
-                          "keytip": "2",
-                          "type": "menuItem"
+                          "size": 32,
+                          "url": "https://sgymdik.github.io/slidekit/assets/GapV-32.png"
                         },
                         {
-                          "id": "B_StretchLeft",
-                          "label": "左端まで伸ばす",
-                          "icons": [
-                            {
-                              "size": 16,
-                              "url": "https://sgymdik.github.io/slidekit/assets/StretchLeft-16.png"
-                            },
-                            {
-                              "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/StretchLeft-m.png"
-                            },
-                            {
-                              "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/StretchLeft-m.png"
-                            }
-                          ],
-                          "supertip": {
-                            "title": "左端まで伸ばす",
-                            "description": "選択図形の左辺を、最も左の図形の左辺まで伸ばす（右辺は固定）　⌥ → Y → X3　⌃⌥P → XL"
-                          },
-                          "actionId": "R_StretchLeft",
-                          "keytip": "3",
-                          "type": "menuItem"
-                        },
-                        {
-                          "id": "B_StretchRight",
-                          "label": "右端まで伸ばす",
-                          "icons": [
-                            {
-                              "size": 16,
-                              "url": "https://sgymdik.github.io/slidekit/assets/StretchRight-16.png"
-                            },
-                            {
-                              "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/StretchRight-m.png"
-                            },
-                            {
-                              "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/StretchRight-m.png"
-                            }
-                          ],
-                          "supertip": {
-                            "title": "右端まで伸ばす",
-                            "description": "右辺を最も右の図形の右辺まで伸ばす　⌥ → Y → X4　⌃⌥P → XR"
-                          },
-                          "actionId": "R_StretchRight",
-                          "keytip": "4",
-                          "type": "menuItem"
-                        },
-                        {
-                          "id": "B_StretchTop",
-                          "label": "上端まで伸ばす",
-                          "icons": [
-                            {
-                              "size": 16,
-                              "url": "https://sgymdik.github.io/slidekit/assets/StretchTop-16.png"
-                            },
-                            {
-                              "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/StretchTop-m.png"
-                            },
-                            {
-                              "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/StretchTop-m.png"
-                            }
-                          ],
-                          "supertip": {
-                            "title": "上端まで伸ばす",
-                            "description": "上辺を最も上の図形の上辺まで伸ばす　⌥ → Y → X5　⌃⌥P → XT"
-                          },
-                          "actionId": "R_StretchTop",
-                          "keytip": "5",
-                          "type": "menuItem"
-                        },
-                        {
-                          "id": "B_StretchBottom",
-                          "label": "下端まで伸ばす",
-                          "icons": [
-                            {
-                              "size": 16,
-                              "url": "https://sgymdik.github.io/slidekit/assets/StretchBottom-16.png"
-                            },
-                            {
-                              "size": 32,
-                              "url": "https://sgymdik.github.io/slidekit/assets/StretchBottom-m.png"
-                            },
-                            {
-                              "size": 80,
-                              "url": "https://sgymdik.github.io/slidekit/assets/StretchBottom-m.png"
-                            }
-                          ],
-                          "supertip": {
-                            "title": "下端まで伸ばす",
-                            "description": "下辺を最も下の図形の下辺まで伸ばす　⌥ → Y → X6　⌃⌥P → XB"
-                          },
-                          "actionId": "R_StretchBottom",
-                          "keytip": "6",
-                          "type": "menuItem"
+                          "size": 80,
+                          "url": "https://sgymdik.github.io/slidekit/assets/GapV-80.png"
                         }
-                      ]
+                      ],
+                      "supertip": {
+                        "title": "縦間隔を指定",
+                        "description": "上から順に、指定 pt 間隔で並べ直す　⌥ → Y → X2"
+                      },
+                      "actionId": "R_GapV",
+                      "keytip": "X2",
+                      "type": "button"
+                    },
+                    {
+                      "id": "B_StretchLeft",
+                      "label": "左端まで伸ばす",
+                      "icons": [
+                        {
+                          "size": 16,
+                          "url": "https://sgymdik.github.io/slidekit/assets/StretchLeft-16.png"
+                        },
+                        {
+                          "size": 32,
+                          "url": "https://sgymdik.github.io/slidekit/assets/StretchLeft-32.png"
+                        },
+                        {
+                          "size": 80,
+                          "url": "https://sgymdik.github.io/slidekit/assets/StretchLeft-80.png"
+                        }
+                      ],
+                      "supertip": {
+                        "title": "左端まで伸ばす",
+                        "description": "選択図形の左辺を、最も左の図形の左辺まで伸ばす（右辺は固定）　⌥ → Y → X3"
+                      },
+                      "actionId": "R_StretchLeft",
+                      "keytip": "X3",
+                      "type": "button"
+                    },
+                    {
+                      "id": "B_StretchRight",
+                      "label": "右端まで伸ばす",
+                      "icons": [
+                        {
+                          "size": 16,
+                          "url": "https://sgymdik.github.io/slidekit/assets/StretchRight-16.png"
+                        },
+                        {
+                          "size": 32,
+                          "url": "https://sgymdik.github.io/slidekit/assets/StretchRight-32.png"
+                        },
+                        {
+                          "size": 80,
+                          "url": "https://sgymdik.github.io/slidekit/assets/StretchRight-80.png"
+                        }
+                      ],
+                      "supertip": {
+                        "title": "右端まで伸ばす",
+                        "description": "右辺を最も右の図形の右辺まで伸ばす　⌥ → Y → X4"
+                      },
+                      "actionId": "R_StretchRight",
+                      "keytip": "X4",
+                      "type": "button"
+                    },
+                    {
+                      "id": "B_StretchTop",
+                      "label": "上端まで伸ばす",
+                      "icons": [
+                        {
+                          "size": 16,
+                          "url": "https://sgymdik.github.io/slidekit/assets/StretchTop-16.png"
+                        },
+                        {
+                          "size": 32,
+                          "url": "https://sgymdik.github.io/slidekit/assets/StretchTop-32.png"
+                        },
+                        {
+                          "size": 80,
+                          "url": "https://sgymdik.github.io/slidekit/assets/StretchTop-80.png"
+                        }
+                      ],
+                      "supertip": {
+                        "title": "上端まで伸ばす",
+                        "description": "上辺を最も上の図形の上辺まで伸ばす　⌥ → Y → X5"
+                      },
+                      "actionId": "R_StretchTop",
+                      "keytip": "X5",
+                      "type": "button"
+                    },
+                    {
+                      "id": "B_StretchBottom",
+                      "label": "下端まで伸ばす",
+                      "icons": [
+                        {
+                          "size": 16,
+                          "url": "https://sgymdik.github.io/slidekit/assets/StretchBottom-16.png"
+                        },
+                        {
+                          "size": 32,
+                          "url": "https://sgymdik.github.io/slidekit/assets/StretchBottom-32.png"
+                        },
+                        {
+                          "size": 80,
+                          "url": "https://sgymdik.github.io/slidekit/assets/StretchBottom-80.png"
+                        }
+                      ],
+                      "supertip": {
+                        "title": "下端まで伸ばす",
+                        "description": "下辺を最も下の図形の下辺まで伸ばす　⌥ → Y → X6"
+                      },
+                      "actionId": "R_StretchBottom",
+                      "keytip": "X6",
+                      "type": "button"
                     }
                   ]
                 },

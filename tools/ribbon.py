@@ -24,6 +24,8 @@ MENU_ICON = {  # icon of the menu button = the most typical command of that grou
     "G_xTools": "XAIExplain",
 }
 
+FLAT = {"G_pAlign", "G_pSlide", "G_pSize", "G_pStretch"}  # all buttons on the ribbon, one click each
+
 
 def icons(name):
     return [{"size": s, "url": f"{BASE}{name}-{s}.png"} for s in (16, 32, 80)]
@@ -35,7 +37,7 @@ def fold(path):
     for rb in m["extensions"][0]["ribbons"]:
         for tab in rb["tabs"]:
             for g in tab["groups"]:
-                if any(c["type"] == "menu" for c in g["controls"]):
+                if g["id"] in FLAT or any(c["type"] == "menu" for c in g["controls"]):
                     continue
                 keep, folded, letter = [], [], None
                 for c in g["controls"]:

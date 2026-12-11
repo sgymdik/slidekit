@@ -434,15 +434,116 @@
     });
   }
 
+
+  // ---------- 13. master / layout check (+ auto fix of old years) ----------
+  // What it looks at (masters, every layout, and every slide because footers are copied per slide):
+  //   A. copyright years older than this year (© 2025 / Copyright 2024 / 2020-2025) -> fixed in place
+  //   B. more than one slide master (usually left over from pasted slides)
+  //   C. layouts with the same name / layouts no slide uses
+  //   D. placeholders on the master or layouts that stick out of the slide
+  //   E. fonts on the master/layouts other than the main font
+  //   F. no confidentiality text on the master
+  var YEAR_RE = /((?:©|\(c\)|\(C\)|copyright)\s*)((?:19|20)\d{2})(\s*[-–〜~]\s*)?((?:19|20)\d{2})?/gi;
+  function yearFixes(text, now) {
+    var out = [], m; YEAR_RE.lastIndex = 0;
+    while ((m = YEAR_RE.exec(text))) {
+      var y1 = Number(m[2]), y2 = m[4] ? Number(m[4]) : null;
+      if (y2 !== null) { if (y2 < now) out.push({ at: m.index + m[1].length + m[2].length + m[3].length, len: 4, from: m[4], to: String(now) }); }
+      else if (y1 < now) out.push({ at: m.index + m[1].length, len: 4, from: m[2], to: String(now) });
+    }
+    return out;
+  }
+  async function collectTexts(ctx) {
+    var S = slideSize(), now = new Date().getFullYear();
+    var masters = ctx.presentation.slideMasters; masters.load("items/id,items/name"); await ctx.sync();
+    var groups = []; // {where, shapes}
+    var layoutLists = masters.items.map(function (m) { var l = m.layouts; l.load("items/id,items/name"); return l; });
+    masters.items.forEach(function (m, i) { groups.push({ where: "マスター「" + (m.name || i + 1) + "」", kind: "master", col: m.shapes }); });
+    await ctx.sync();
+    layoutLists.forEach(function (ll, i) { ll.items.forEach(function (l) { groups.push({ where: "レイアウト「" + l.name + "」", kind: "layout", col: l.shapes, layoutId: l.id }); }); });
+    var slides = ctx.presentation.slides; slides.load("items/id,items/layout/id"); await ctx.sync().catch(function () { slides.load("items/id"); return ctx.sync(); });
+    slides.items.forEach(function (sl, i) { groups.push({ where: (i + 1) + " 枚目", kind: "slide", col: sl.shapes }); });
+    groups.forEach(function (g) { g.col.load("items/id,items/name,items/type,items/left,items/top,items/width,items/height"); });
+    await ctx.sync();
+    var trs = [];
+    groups.forEach(function (g) { g.col.items.forEach(function (s) { if (!/^(GeometricShape|TextBox|Placeholder|Unsupported)$/.test(s.type)) return; var tr = s.textFrame.textRange; tr.load("text,font/name"); trs.push({ g: g, s: s, tr: tr }); }); });
+    await ctx.sync().catch(function () {});
+    trs.forEach(function (o) { try { o.text = o.tr.text || ""; } catch (e) { o.text = ""; } try { o.font = o.tr.font.name || ""; } catch (e) { o.font = ""; } });
+    var usedLayouts = {};
+    slides.items.forEach(function (sl) { try { usedLayouts[sl.layout.id] = 1; } catch (e) {} });
+    return { S: S, now: now, masters: masters.items, layoutLists: layoutLists, groups: groups, trs: trs, usedLayouts: usedLayouts };
+  }
+  async function fixYears(ctx, D) {
+    var done = [];
+    D.trs.forEach(function (o) {
+      var fx = yearFixes(o.text, D.now); if (!fx.length) return;
+      // replace only the 4 digits so the font/colour of the run is kept
+      fx.forEach(function (f) { o.tr.getSubstring(f.at, f.len).text = f.to; });
+      done.push(o.g.where + ": " + fx.map(function (f) { return f.from; }).join("・") + " → " + D.now + "（" + o.text.replace(/\s+/g, " ").slice(0, 40) + "）");
+    });
+    if (done.length) await ctx.sync();
+    return done;
+  }
+  function reviewMaster(D) {
+    var warn = [];
+    if (D.masters.length > 1) warn.push("マスターが " + D.masters.length + " 個あります（貼り付けで持ち込まれたもの）: " + D.masters.map(function (m) { return m.name; }).join("、"));
+    D.layoutLists.forEach(function (ll, i) {
+      var seen = {}, dup = [], unused = [];
+      ll.items.forEach(function (l) { if (seen[l.name]) dup.push(l.name); seen[l.name] = 1; if (Object.keys(D.usedLayouts).length && !D.usedLayouts[l.id]) unused.push(l.name); });
+      if (dup.length) warn.push("同じ名前のレイアウト: " + dup.join("、"));
+      if (unused.length) warn.push("使われていないレイアウト " + unused.length + " 個（マスター " + (i + 1) + "）: " + unused.slice(0, 8).join("、") + (unused.length > 8 ? " …" : ""));
+    });
+    var fonts = {};
+    D.groups.forEach(function (g) {
+      if (g.kind === "slide") return;
+      g.col.items.forEach(function (s) {
+        if (s.left < -1 || s.top < -1 || s.left + s.width > D.S.w + 1 || s.top + s.height > D.S.h + 1) warn.push(g.where + " の「" + s.name + "」がスライドの外にはみ出しています");
+      });
+    });
+    D.trs.forEach(function (o) { if (o.g.kind !== "slide" && o.font) fonts[o.font] = (fonts[o.font] || 0) + 1; });
+    var fk = Object.keys(fonts).sort(function (a, b) { return fonts[b] - fonts[a]; });
+    if (fk.length > 1) warn.push("マスター/レイアウトのフォントが混ざっています: " + fk.map(function (f) { return f + "×" + fonts[f]; }).join("、"));
+    if (!D.trs.some(function (o) { return o.g.kind === "master" && /confidential|機密|社外秘/i.test(o.text); })) warn.push("マスターに機密の表示がありません");
+    return warn;
+  }
+  async function masterCheck(ctx) {
+    var D = await collectTexts(ctx);
+    var done = await fixYears(ctx, D);
+    var warn = reviewMaster(D);
+    await note("マスターの点検", (done.length ? "■ 古い年を直しました（" + done.length + " か所）\n" + done.slice(0, 30).join("\n") + (done.length > 30 ? "\n…ほか " + (done.length - 30) + " 件" : "") : "■ 古い年: なし（" + D.now + " 年）") +
+      "\n\n■ 気になる点\n" + (warn.length ? warn.map(function (w) { return "⚠ " + w; }).join("\n") : "なし"));
+  }
+  // Auto: when the file is opened (and every 10 min while it is open) fix old years silently and say what changed.
+  var autoBusy = false;
+  function autoYearFix() {
+    var off = false; try { off = localStorage.getItem("sk.masterAutoFix") === "off"; } catch (e) {}
+    if (off || autoBusy || dialogOpen) return;
+    autoBusy = true;
+    PowerPoint.run(async function (ctx) {
+      var D = await collectTexts(ctx); var done = await fixYears(ctx, D);
+      if (done.length) await note("古い年を自動で直しました", done.slice(0, 20).join("\n") + (done.length > 20 ? "\n…ほか " + (done.length - 20) + " 件" : "") +
+        "\n\n（止めるときはコマンドパレットで「マスターの自動修正」）");
+    }).catch(function () {}).then(function () { autoBusy = false; });
+  }
+  async function masterAutoToggle() {
+    var on = true; try { on = localStorage.getItem("sk.masterAutoFix") !== "off"; } catch (e) {}
+    var v = await form("マスターの自動修正", [{ name: "on", label: "開いたときに古い年（© 2025 など）を自動で直す", type: "select", value: on ? "on" : "off", options: [{ value: "on", label: "直す" }, { value: "off", label: "直さない" }] }]);
+    if (!v) return;
+    try { localStorage.setItem("sk.masterAutoFix", v.on); } catch (e) {}
+    if (v.on === "on") autoYearFix();
+  }
+
   // ---------- wire up ----------
   var CMDS = {
     TableTidy: tableTidy, NumberUnits: numberUnits, CagrArrow: cagrArrow, MatrixLayout: matrixLayout,
     ConnectArrow: connectArrow, OverflowCheck: overflowCheck, TitleOutline: titleOutline, SourceUnify: sourceUnify,
-    PageMarkCheck: pageMarkCheck, SelectSameType: selectSameType, SelectionInfo: selectionInfo, SystemDiagram: systemDiagram
+    PageMarkCheck: pageMarkCheck, SelectSameType: selectSameType, SelectionInfo: selectionInfo, SystemDiagram: systemDiagram,
+    MasterCheck: masterCheck, MasterAutoToggle: function () { return masterAutoToggle(); }
   };
-  window.SlideKitExtras = { commands: CMDS, route: route, layout: layout, drawDiagram: drawDiagram };
+  window.SlideKitExtras = { commands: CMDS, yearFixes: yearFixes, route: route, layout: layout, drawDiagram: drawDiagram };
   Office.onReady(function (info) {
     if (info.host !== Office.HostType.PowerPoint) return;
     Object.keys(CMDS).forEach(function (id) { Office.actions.associate("R_" + id, run(CMDS[id])); });
+    setTimeout(autoYearFix, 3000); setInterval(autoYearFix, 600000);
   });
 })();

@@ -854,6 +854,16 @@ def PageMarkCheck(p):
 
 
 @icon
+def MasterCheck(p):
+    p.box(3, 3, 29, 29, NAVY, 2); p.rect(6, 6, 26, 10, LIGHT); p.rect(18, 20, 28, 28, ORANGE); p.text(23, 24, "✓", 7, WHITE)
+
+
+@icon
+def MasterAutoToggle(p):
+    p.box(3, 3, 29, 29, NAVY, 2); p.rect(6, 6, 26, 10, LIGHT); p.text(16, 21, "A", 10, ORANGE)
+
+
+@icon
 def SelectSameType(p):
     p.text(9, 9, "T", 10, NAVY); p.text(23, 9, "T", 10, NAVY)
     p.dashed(2, 2, 16, 16, ORANGE); p.dashed(16, 2, 30, 16, ORANGE); p.rect(6, 20, 26, 28, LIGHT)

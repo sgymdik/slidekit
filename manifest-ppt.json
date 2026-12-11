@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.30/MicrosoftTeams.schema.json",
   "manifestVersion": "1.30",
-  "version": "2.2.0",
+  "version": "2.4.0",
   "id": "ea7d314e-45c3-40f6-9561-9ff8cfb9b9ee",
   "developer": {
     "name": "SlideKit",
@@ -780,6 +780,16 @@
               "id": "R_SystemDiagram",
               "type": "executeFunction",
               "displayName": "構成図を作る（AI）"
+            },
+            {
+              "id": "R_MasterCheck",
+              "type": "executeFunction",
+              "displayName": "マスターの点検"
+            },
+            {
+              "id": "R_MasterAutoToggle",
+              "type": "executeFunction",
+              "displayName": "マスターの自動修正 オン/オフ"
             }
           ]
         }
@@ -3253,6 +3263,56 @@
                           },
                           "actionId": "R_SystemDiagram",
                           "keytip": "C"
+                        },
+                        {
+                          "id": "I_MasterCheck",
+                          "type": "menuItem",
+                          "label": "マスターの点検",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/MasterCheck-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/MasterCheck-m.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/MasterCheck-m.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "マスターの点検",
+                            "description": "マスター・レイアウト・フッターを点検し、古い年（© 2025 など）を今年に直す　⌥ → Y → K → E"
+                          },
+                          "actionId": "R_MasterCheck",
+                          "keytip": "E"
+                        },
+                        {
+                          "id": "I_MasterAutoToggle",
+                          "type": "menuItem",
+                          "label": "マスターの自動修正 オン/オフ",
+                          "icons": [
+                            {
+                              "size": 16,
+                              "url": "https://sgymdik.github.io/slidekit/assets/MasterAutoToggle-16.png"
+                            },
+                            {
+                              "size": 32,
+                              "url": "https://sgymdik.github.io/slidekit/assets/MasterAutoToggle-m.png"
+                            },
+                            {
+                              "size": 80,
+                              "url": "https://sgymdik.github.io/slidekit/assets/MasterAutoToggle-m.png"
+                            }
+                          ],
+                          "supertip": {
+                            "title": "マスターの自動修正 オン/オフ",
+                            "description": "ファイルを開いたときに古い年を自動で直すかを切り替える　⌥ → Y → K → F"
+                          },
+                          "actionId": "R_MasterAutoToggle",
+                          "keytip": "F"
                         }
                       ]
                     }
